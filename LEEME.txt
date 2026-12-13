@@ -1,0 +1,19 @@
+DETALLE ESPECIAL PARA WILMA
+
+ARCHIVOS:
+- index.html: portada y felicitación inicial.
+- carta.html: carta de graduación.
+- jardin.html: jardín de deseos.
+- final.html: mensaje final personal.
+- estilos.css: diseño, colores y animaciones.
+- app.js: efectos y control de música.
+- a-donde-va-el-viento.mp3: música de las páginas principales.
+- yellow-coldplay.mp3: música de la página final.
+
+IMPORTANTE:
+Todos los archivos están directamente en la carpeta raíz. No cambies los nombres.
+Abre index.html para comenzar.
+
+La reproducción automática depende del navegador. Si el celular bloquea la música al entrar,
+toca una vez la pantalla o el botón “Música” para iniciarla.
+Para publicar la página, sube todos los archivos juntos conservando sus nombres.

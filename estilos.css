@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+:root{--gold:#d8b56d;--gold2:#f0dba9;--ink:#08070b;--muted:#c8bdc4;--panel:rgba(24,18,29,.78)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:#f7edf2;background:radial-gradient(ellipse at 50% 20%,#342338 0%,#17121e 42%,#07070b 100%);font-family:Montserrat,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 20%,rgba(216,181,109,.055),transparent 75%);z-index:0}
+.top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:25px 7%;font-size:9px;letter-spacing:3px;color:#cfc0c8}.brand{font:600 25px 'Cormorant Garamond',serif;color:var(--gold2);text-decoration:none;letter-spacing:1px}
+.hero,.page-wrap{position:relative;z-index:1;min-height:calc(100vh - 80px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:45px 22px 70px}
+.eyebrow,.small-gold{font-size:10px;letter-spacing:4px;color:var(--gold);font-weight:500}.cap{font-size:40px;margin:25px 0 10px;filter:drop-shadow(0 0 15px #d8b56d66)}
+h1,.page-title{font:500 clamp(54px,10vw,104px)/.9 'Cormorant Garamond',serif;margin:15px 0 25px;letter-spacing:-2px}h1 em,.page-title em{font-weight:400;color:var(--gold2)}
+.lead{max-width:610px;color:#eee1e7;font:400 19px/1.7 'Cormorant Garamond',serif;margin:0 auto 12px}.sublead{max-width:540px;color:var(--muted);font-size:12px;line-height:1.9;margin:0 auto 30px}
+.main-btn{display:inline-flex;align-items:center;gap:28px;margin:25px auto 12px;padding:15px 24px;border:1px solid #b9965e;color:#f6e5c5;text-decoration:none;text-transform:uppercase;font-size:9px;letter-spacing:2px;transition:.3s;background:rgba(12,10,15,.35)}.main-btn span{font-size:17px}.main-btn:hover{background:#d8b56d;color:#171018;transform:translateY(-3px);box-shadow:0 8px 35px #d8b56d33}
+.scroll-note{margin-top:60px;color:#93828e;font-size:8px;letter-spacing:3px}
+.page-wrap{max-width:900px;margin:auto;min-height:calc(100vh - 80px);padding-top:55px}.page-title{font-size:clamp(48px,8vw,76px);margin:20px 0 32px}
+.letter{max-width:740px;text-align:left;background:var(--panel);border:1px solid rgba(216,181,109,.25);padding:clamp(24px,5vw,48px);box-shadow:0 20px 70px #0005;backdrop-filter:blur(8px);margin:0 auto 20px}
+.letter p{font:400 18px/1.75 'Cormorant Garamond',serif;color:#e9dfe5;margin:0 0 17px}.letter .signature{color:var(--gold2);font-style:italic;text-align:right;margin:25px 0 0}
+.back-link{color:#bba8b4;text-decoration:none;font-size:10px;letter-spacing:1px;margin:15px auto 35px}.back-link:hover{color:var(--gold2)}
+.wish-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;width:min(700px,100%);margin:20px auto}
+.wish{padding:25px 18px;border:1px solid #b9965e55;background:rgba(27,20,32,.72);transition:.3s}.wish:hover{transform:translateY(-5px);border-color:var(--gold)}
+.wish span{font:34px 'Cormorant Garamond',serif;color:var(--gold2)}.wish h2{font:600 25px 'Cormorant Garamond',serif;color:var(--gold2);margin:8px}.wish p{font:14px/1.7 Montserrat,sans-serif;color:#cfc1ca;margin:0}
+.closing{font:italic 19px 'Cormorant Garamond',serif;color:#e6d5df;margin:20px auto 0}.final-letter{max-width:650px}.final-letter .highlight-line{color:var(--gold2);font-style:italic;font-size:21px}.end-sign{font:italic 19px 'Cormorant Garamond',serif;color:var(--gold2)}
+.music-toggle{position:fixed;z-index:5;right:20px;bottom:20px;border:1px solid #c6a46b88;border-radius:30px;background:#151019d9;color:#f2dba9;padding:11px 17px;cursor:pointer;font:12px Montserrat;letter-spacing:1px;box-shadow:0 5px 25px #0006}.music-toggle span{font-size:10px}
+.stars,.petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#f8e7c6;opacity:.55;animation:twinkle 3s infinite alternate}.petal{position:absolute;top:-30px;color:#d9a8bb;opacity:.32;animation:fall linear infinite;font-size:13px}
+@keyframes twinkle{to{opacity:1;transform:scale(1.8)}}@keyframes fall{to{transform:translateY(110vh) rotate(480deg);opacity:0}}
+@media(max-width:600px){.top{padding:20px 5%;font-size:8px;letter-spacing:2px}.hero{padding-top:35px}.wish-grid{grid-template-columns:1fr}.letter p{font-size:17px}.page-wrap{padding-left:17px;padding-right:17px}.music-toggle{right:12px;bottom:12px}}
